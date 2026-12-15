@@ -1,0 +1,42 @@
+<article class="wk-home">
+  <section class="wk-hero">
+    <div class="wk-hero-copy">
+      {{ with .Params.heroCaption }}
+        <p class="wk-kicker">{{ . }}</p>
+      {{ end }}
+      <h1 class="wk-title">{{ .Title }}</h1>
+      {{ with .Params.heroLead }}
+        <p class="wk-lead">{{ . | markdownify }}</p>
+      {{ end }}
+      {{ with .Params.heroButtons }}
+        <div class="wk-actions">
+          {{ range . }}
+            {{ $external := or (strings.HasPrefix .url "http://") (strings.HasPrefix .url "https://") }}
+            <a
+              class="wk-btn{{ if eq .style "outline" }} wk-btn-outline{{ end }}"
+              href="{{ .url }}"
+              {{ if $external }}target="_blank" rel="noopener"{{ end }}>
+              {{ .label }}
+            </a>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+    <aside class="wk-terminal" aria-hidden="true">
+      <div class="wk-terminal-head">
+        <span class="wk-dot wk-dot-r"></span>
+        <span class="wk-dot wk-dot-y"></span>
+        <span class="wk-dot wk-dot-g"></span>
+        <span class="wk-terminal-title">hello.c</span>
+      </div>
+      <div class="wk-terminal-body wk-code">
+        <p><span class="wk-pp">#include</span> <span class="wk-str">&lt;stdio.h&gt;</span></p>
+        <p>&nbsp;</p>
+        <p><span class="wk-kw">int</span> <span class="wk-fn">main</span>(<span class="wk-kw">void</span>) {</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="wk-fn">printf</span>(<span class="wk-str">"hello, world\n"</span>);</p>
+        <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="wk-kw">return</span> 0;</p>
+        <p>}</p>
+      </div>
+    </aside>
+  </section>
+</article>

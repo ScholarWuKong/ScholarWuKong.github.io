@@ -5,7 +5,7 @@ colorScheme = "github"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
-Logo = "img/jingu.svg"
+Logo = "img/logo.svg"
 
 enableSearch = true
 enableCodeCopy = true
@@ -14,7 +14,7 @@ enableStructuredBreadcrumbs = true
 mainSections = ["posts"]
 defaultFeaturedImage = "images/v3/tech-grid.svg"
 defaultBackgroundImage = "images/v3/site-background.svg"
-backgroundCanvas = true
+backgroundCanvas = false
 hotlinkFeatureImage = false
 fingerprintAlgorithm = "sha512"
 
@@ -29,7 +29,7 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "landing"
+  layout = "custom"
   layoutSwitcher = false
   showRecent = true
   showRecentItems = 6

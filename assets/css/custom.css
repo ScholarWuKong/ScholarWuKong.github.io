@@ -1,0 +1,200 @@
+/* Custom homepage: a clean developer-style hero. */
+.wk-home {
+  max-width: 68rem;
+  margin: 3.25rem auto 0;
+}
+
+.wk-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 6vw, 4rem);
+  align-items: center;
+  padding: 1rem 0 1.5rem;
+}
+
+.wk-kicker {
+  margin: 0 0 0.9rem;
+  color: rgb(var(--color-primary-600));
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+html.dark .wk-kicker {
+  color: rgb(var(--color-primary-400));
+}
+
+.wk-title {
+  margin: 0;
+  max-width: 15ch;
+  color: rgb(var(--color-neutral-900));
+  font-size: clamp(2.2rem, 4.3vw, 3.5rem);
+  font-weight: 850;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+
+html.dark .wk-title {
+  color: rgb(var(--color-neutral-50));
+}
+
+.wk-lead {
+  max-width: 40rem;
+  margin: 1.25rem 0 0;
+  color: rgb(var(--color-neutral-600));
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+html.dark .wk-lead {
+  color: rgb(var(--color-neutral-300));
+}
+
+.wk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.7rem;
+}
+
+.wk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.68rem 1rem;
+  border-radius: 0.55rem;
+  background: rgb(var(--color-primary-600));
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.wk-btn:hover {
+  background: rgb(var(--color-primary-700));
+  color: #fff;
+}
+
+.wk-btn-outline {
+  border: 1px solid rgb(var(--color-neutral-300));
+  background: transparent;
+  color: rgb(var(--color-neutral-700));
+}
+
+.wk-btn-outline:hover {
+  border-color: rgb(var(--color-neutral-400));
+  background: rgb(var(--color-neutral-100));
+  color: rgb(var(--color-neutral-900));
+}
+
+html.dark .wk-btn-outline {
+  border-color: rgb(var(--color-neutral-600));
+  color: rgb(var(--color-neutral-200));
+}
+
+html.dark .wk-btn-outline:hover {
+  border-color: rgb(var(--color-neutral-500));
+  background: rgb(var(--color-neutral-700));
+  color: #fff;
+}
+
+.wk-terminal {
+  justify-self: end;
+  width: 100%;
+  max-width: 28rem;
+  overflow: hidden;
+  border: 1px solid #1e293b;
+  border-radius: 0.9rem;
+  background: #0b1220;
+  box-shadow: 0 26px 70px rgba(15, 23, 42, 0.18);
+  color: #cbd5e1;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.82rem;
+}
+
+html.dark .wk-terminal {
+  border-color: #334155;
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.45);
+}
+
+.wk-terminal-head {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid #1e293b;
+  background: #111c2e;
+}
+
+.wk-dot {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 999px;
+}
+
+.wk-dot-r { background: #f87171; }
+.wk-dot-y { background: #fbbf24; }
+.wk-dot-g { background: #4ade80; }
+
+.wk-terminal-title {
+  margin-left: auto;
+  color: #64748b;
+  font-size: 0.72rem;
+}
+
+.wk-terminal-body {
+  padding: 1.1rem 1.15rem 1.25rem;
+}
+
+.wk-terminal-body p {
+  margin: 0 0 0.45rem;
+  white-space: pre-wrap;
+}
+
+.wk-terminal-body p:last-child {
+  margin-bottom: 0;
+}
+
+.wk-pp {
+  color: #c084fc;
+}
+
+.wk-str {
+  color: #86efac;
+}
+
+.wk-kw {
+  color: #60a5fa;
+}
+
+.wk-fn {
+  color: #e2e8f0;
+}
+
+.wk-code {
+  color: #cbd5e1;
+}
+
+@media (max-width: 900px) {
+  .wk-home {
+    margin-top: 1.75rem;
+  }
+
+  .wk-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .wk-terminal {
+    justify-self: start;
+    max-width: 100%;
+  }
+
+  .wk-title {
+    max-width: none;
+  }
+}

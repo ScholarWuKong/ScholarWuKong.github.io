@@ -4,7 +4,7 @@
 
 - 英文主页：<https://scholarwukong.com/>
 - 中文主页：<https://scholarwukong.com/zh/>
-- 主题：Blowfish v3（landing 首页、默认浅色、支持深色切换）
+- 主题：Blowfish v3（自定义技术风首页、默认浅色、支持深色切换）
 - 功能：中英双语、站内搜索、标签/分类、RSS、阅读进度等
 - 仓库：<https://github.com/ScholarWuKong/ScholarWuKong.github.io>
 - 本地项目位置：`D:\ScholarWuKong\scholarwukong.com`
@@ -32,8 +32,10 @@ scholarwukong.com/
 │     ├─ posts/              # 中文文章
 │     └─ about.md
 ├─ assets/img/
-│  └─ jingu.svg              # 金箍图标（导航栏、作者头像、favicon）
+│  └─ logo.svg               # W 字母徽标（导航栏、favicon）
 ├─ assets/images/v3/         # 站点背景与默认文章卡片图
+├─ assets/css/custom.css     # 自定义首页样式
+├─ layouts/partials/home/    # 自定义首页模板（custom.html）
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
 ├─ static/                   # favicon 等静态文件
@@ -89,10 +91,10 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 
 - 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（当前 `github`，可选 `ocean`、`blowfish`、`autumn`、`neon`、`terminal` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
 - 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `Wukong`、中文 `悟空`）。
-- 顶部图标：`assets/img/jingu.svg`；favicon 与 `static/site.webmanifest` 使用同一套金箍图标。
+- 顶部图标：`assets/img/logo.svg`；favicon 与 `static/site.webmanifest` 使用同一套 W 字母图标。
 - 默认深/浅色：`defaultAppearance`。
-- 首页布局：`[homepage] layout`（当前 `landing`；也可用 `profile`、`hero`、`card`、`background`）。
-- 用户头像：语言配置里的 `[params.author] image`（当前 `img/jingu.svg`，与顶部图标一致）。
+- 首页布局：`[homepage] layout` 当前为 `custom`；自定义首页模板在 `layouts/partials/home/custom.html`，样式在 `assets/css/custom.css`。也可切回主题自带的 `profile`、`landing`、`hero`、`card`、`background`。
+- 首页文案：`content/en/_index.md` 和 `content/zh/_index.md` 里的 `title`、`heroCaption`、`heroLead`、`heroButtons`。
 - 作者名、一句话简介、社交链接：`config/_default/languages.en.toml` 和 `languages.zh.toml` 里的 `[params.author]`。
 - 首页正文：`content/en/_index.md` 和 `content/zh/_index.md`。
 
@@ -131,7 +133,7 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 当前站点没有使用 AI 生成的人物图，也没有使用影视、游戏截图或古版画：
 
-- 金箍图标：`assets/img/jingu.svg`，站点自绘 SVG，用于导航栏 Logo、作者头像、favicon 和 PWA 图标。
+- 站点图标：`assets/img/logo.svg`，自绘的 W 字母 + 代码光标徽标，用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
-- 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例。
-- 首页没有 hero 大图；若以后要加，可在 `content/*/_index.md` 中写 `heroImage`，并使用自己制作或有授权的图片。
+- 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。
+- 首页的代码卡片由 `layouts/partials/home/custom.html` 和 `assets/css/custom.css` 实现，不是图片。

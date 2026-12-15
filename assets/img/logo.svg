@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Wukong">
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111c2e"/>
+      <stop offset="1" stop-color="#070d18"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#logo-bg)" stroke="#1f2937" stroke-width="2"/>
+  <path
+    d="M117 182L175 334L231 228L287 334L345 182"
+    fill="none"
+    stroke="#f8fafc"
+    stroke-width="42"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+  <rect x="357" y="298" width="38" height="56" rx="8" fill="#38bdf8"/>
+</svg>

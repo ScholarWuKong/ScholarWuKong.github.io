@@ -14,9 +14,8 @@ contentDir = "content/en"
 
   [params.author]
     name = "Scholar Wukong"
-    image = "img/jingu.svg"
     imageQuality = 90
-    headline = "Software Engineering student at UESTC"
+    headline = "Software Engineering @ UESTC"
     bio = "Software Engineering undergraduate at the University of Electronic Science and Technology of China. I write about what I'm learning — C, computer systems, web development — and the things I build along the way."
     links = [
       { github = "https://github.com/scholarwukong" },
