@@ -2,10 +2,14 @@
 title: "关于"
 date: 2026-12-15
 lastmod: 2026-12-15
-ShowToc: false
-ShowReadingTime: false
-ShowBreadCrumbs: false
-hideMeta: true
+showTableOfContents: false
+showReadingTime: false
+showBreadcrumbs: false
+showAuthor: false
+showDate: false
+showViews: false
+showLikes: false
+showTaxonomies: false
 translationKey: "about"
 ---
 

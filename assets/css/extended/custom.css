@@ -1,6 +1,0 @@
-/* Small personal tweaks on top of PaperMod. */
-
-/* Slightly more breathing room for mixed Chinese/English long-form text. */
-.post-content {
-  line-height: 1.8;
-}
