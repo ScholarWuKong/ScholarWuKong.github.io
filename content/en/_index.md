@@ -18,7 +18,7 @@ translationKey: "home"
 
 {{< stats >}}
 {{< stat value="2" label="Languages" >}}English & 中文{{< /stat >}}
-{{< stat value="6" label="Courses" >}}Sophomore-year courses, more coming{{< /stat >}}
+{{< stat value="5" label="Courses" >}}Sophomore-year courses, more coming{{< /stat >}}
 {{< stat value="300+" label="Files" >}}Slides, assignments and review notes{{< /stat >}}
 {{< /stats >}}
 

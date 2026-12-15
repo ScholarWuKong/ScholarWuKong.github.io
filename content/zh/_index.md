@@ -18,7 +18,7 @@ translationKey: "home"
 
 {{< stats >}}
 {{< stat value="2" label="语言" >}}English & 中文{{< /stat >}}
-{{< stat value="6" label="课程" >}}大二课程资料陆续整理中{{< /stat >}}
+{{< stat value="5" label="课程" >}}大二课程资料陆续整理中{{< /stat >}}
 {{< stat value="300+" label="份资料" >}}课件、作业与复习资料{{< /stat >}}
 {{< /stats >}}
 
