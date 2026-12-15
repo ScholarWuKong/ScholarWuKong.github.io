@@ -73,7 +73,8 @@ title: "文章标题"
 date: 2026-12-15
 draft: false
 tags: ["学习"]
-categories: ["笔记"]
+series: ["C语言"]
+series_order: 1
 translationKey: "my-post"
 summary: "一句话摘要。"
 showTableOfContents: false
