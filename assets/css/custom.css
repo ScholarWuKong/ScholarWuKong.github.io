@@ -98,6 +98,88 @@ html.dark .wk-wechat img {
   width: 1.3em;
 }
 
+/* Columns overview page. */
+.wk-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0 3rem;
+}
+
+.wk-column-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgb(var(--color-neutral-200));
+  border-radius: 0.9rem;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+}
+
+html.dark .wk-column-card {
+  background: rgba(17, 24, 39, 0.85);
+  border-color: rgb(var(--color-neutral-700));
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.wk-column-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgb(var(--color-neutral-500));
+}
+
+.wk-column-count {
+  white-space: nowrap;
+}
+
+.wk-column-title {
+  margin: 0;
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.wk-column-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wk-column-title a:hover {
+  color: rgb(var(--color-primary-500));
+}
+
+.wk-column-desc {
+  flex: 1;
+  margin: 0;
+  color: rgb(var(--color-neutral-600));
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+html.dark .wk-column-desc {
+  color: rgb(var(--color-neutral-400));
+}
+
+.wk-column-link {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.wk-column-link a {
+  color: rgb(var(--color-primary-500));
+  text-decoration: none;
+}
+
+.wk-column-link a:hover {
+  text-decoration: underline;
+}
+
 /* Let the illustration on the right of the Blowfish landing hero show
    through without making the centered headline hard to read. */
 #landing-hero-background > div.absolute.inset-0 {
@@ -120,6 +202,10 @@ html.dark #landing-hero-background > div.absolute.inset-0 {
 
 @media (max-width: 640px) {
   .wk-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .wk-columns {
     grid-template-columns: 1fr;
   }
 }

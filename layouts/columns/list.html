@@ -1,0 +1,43 @@
+{{ define "main" }}
+  {{ $zh := eq site.Language.Lang "zh" }}
+  <header class="mt-5">
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title | emojify }}</h1>
+    {{ with .Description }}
+      <p class="mt-2 max-w-prose text-neutral-600 dark:text-neutral-400">{{ . }}</p>
+    {{ end }}
+  </header>
+
+  <section class="wk-columns">
+    {{ range .Params.columns }}
+      {{ $kind := .kind }}
+      {{ $term := .term }}
+      {{ $path := printf "/%s/%s/" $kind $term }}
+      {{ with site.GetPage $path }}
+        {{ $count := len .Pages }}
+        <article class="wk-column-card">
+          <div class="wk-column-card-head">
+            <span class="wk-column-kind">
+              {{ if eq $kind "categories" }}
+                {{ if $zh }}栏目{{ else }}Column{{ end }}
+              {{ else }}
+                {{ if $zh }}连载{{ else }}Series{{ end }}
+              {{ end }}
+            </span>
+            <span class="wk-column-count">
+              {{ if gt $count 0 }}
+                {{ $count }}{{ if $zh }} 篇{{ else }} article{{ if ne $count 1 }}s{{ end }}{{ end }}
+              {{ else }}
+                {{ if $zh }}文章整理中{{ else }}Coming soon{{ end }}
+              {{ end }}
+            </span>
+          </div>
+          <h2 class="wk-column-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          {{ with .Description }}<p class="wk-column-desc">{{ . }}</p>{{ end }}
+          <p class="wk-column-link">
+            <a href="{{ .RelPermalink }}">{{ if $zh }}查看文章{{ else }}View articles{{ end }} →</a>
+          </p>
+        </article>
+      {{ end }}
+    {{ end }}
+  </section>
+{{ end }}

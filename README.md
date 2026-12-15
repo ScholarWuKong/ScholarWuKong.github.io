@@ -101,6 +101,14 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 - 当前社交链接包含 GitHub、B站、知乎、小红书、抖音和微信公众号；平台图标在 `assets/icons/`。页脚图标由 `layouts/partials/extend-footer.html` 渲染。公众号二维码在 `static/images/wechat/wechat-qr.jpg`，显示在两个 About 页的“关注我 / Follow”区域，锚点为 `#wechat`。
 - 首页正文：`content/en/_index.md` 和 `content/zh/_index.md`。
 
+## 专栏与连载
+
+- 专栏总览页：`content/en/columns/_index.md`、`content/zh/columns/_index.md`，页面模板为 `layouts/columns/list.html`。
+- 散文是栏目（`categories`）：中文文章写 `categories: ["散文"]`，英文文章写 `categories: ["Essays"]`。
+- 微积分、线代、C语言是连载（`series`）：文章写 `series` 和数字 `series_order`，例如中文 `series: ["微积分"]`、`series_order: 1`；英文用 `Calculus`、`Linear Algebra`、`C`。连载页和文章内的系列目录都会按 `series_order` 排序。
+- 各专栏的说明页在 `content/*/categories/` 和 `content/*/series/` 下；新增专栏时，同步在总览页的 `columns` 列表里加一项。
+- 顶部“专栏 / Columns”入口在 `config/_default/menus.en.toml` 和 `menus.zh.toml`。
+
 ## 学习资料仓库
 
 课程资料和学习笔记放在同一父目录下的 `ScholarWuKong-In-UESTC`，GitHub 仓库为

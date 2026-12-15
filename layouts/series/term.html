@@ -1,0 +1,32 @@
+{{ define "main" }}
+  {{ .Scratch.Set "scope" "term" }}
+  {{ $zh := eq site.Language.Lang "zh" }}
+  <header class="mt-5">
+    <h1 class="mt-5 text-4xl font-extrabold text-neutral-900 dark:text-neutral">{{ .Title }}</h1>
+    {{ with .Description }}
+      <p class="mt-2 max-w-prose text-neutral-600 dark:text-neutral-400">{{ . }}</p>
+    {{ end }}
+  </header>
+
+  {{ with .Content }}
+    <section class="mt-4 max-w-prose prose dark:prose-invert">{{ . }}</section>
+  {{ end }}
+
+  {{ if gt (len .Pages) 0 }}
+    <section class="mt-8 space-y-8">
+      {{ range sort .Pages "Params.series_order" "asc" }}
+        <div>
+          <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-neutral-500">
+            {{ if $zh }}第{{ else }}Part{{ end }}
+            {{ .Params.series_order }}
+          </p>
+          {{ partial "article-link/simple.html" . }}
+        </div>
+      {{ end }}
+    </section>
+  {{ else }}
+    <p class="mt-8 text-neutral-500 dark:text-neutral-400">
+      {{ if $zh }}文章整理中，敬请期待。{{ else }}Articles are being prepared. Check back soon.{{ end }}
+    </p>
+  {{ end }}
+{{ end }}

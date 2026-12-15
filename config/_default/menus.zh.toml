@@ -4,6 +4,11 @@
   weight = 10
 
 [[main]]
+  name = "专栏"
+  pageRef = "columns"
+  weight = 15
+
+[[main]]
   name = "学习资料"
   pre = "graduation-cap"
   url = "https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC"
