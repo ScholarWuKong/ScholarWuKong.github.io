@@ -5,7 +5,7 @@ colorScheme = "github"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
-Logo = "img/logo.svg"
+Logo = "img/logo.png"
 
 enableSearch = true
 enableCodeCopy = true
