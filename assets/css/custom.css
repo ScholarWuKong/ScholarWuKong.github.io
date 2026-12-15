@@ -1,0 +1,22 @@
+/*
+ * Site-specific tweaks.
+ * The landing hero uses a wide AI illustration; keep the left side light
+ * enough for dark headline text, but let the figure on the right show through.
+ */
+#landing-hero-background > div.absolute.inset-0 {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 250, 252, 0.9) 0%,
+    rgba(248, 250, 252, 0.68) 42%,
+    rgba(248, 250, 252, 0.32) 100%
+  ) !important;
+}
+
+html.dark #landing-hero-background > div.absolute.inset-0 {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 23, 42, 0.82) 0%,
+    rgba(15, 23, 42, 0.5) 55%,
+    rgba(15, 23, 42, 0.16) 100%
+  ) !important;
+}

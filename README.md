@@ -32,8 +32,7 @@ scholarwukong.com/
 │     ├─ posts/              # 中文文章
 │     └─ about.md
 ├─ assets/img/
-│  ├─ avatar.png             # 头像（齐天大圣古版画裁切）
-│  └─ featured.png           # 旧版备用封面图
+│  └─ avatar.png             # 头像（AI 生成的齐天大圣艺术图）
 ├─ assets/images/v3/         # landing 背景、hero 图与 Wukong 主题图
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
@@ -128,7 +127,7 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 ## 图片来源
 
-网站里的孙悟空形象来自 Wikimedia Commons 上可自由使用的古版画，不是现代影视作品截图：
+网站里的齐天大圣形象是 AI 生成的原创数字艺术图，不是影视剧、游戏原画或古版画：
 
-- 首页 hero 图：基于 [File:Xiyou.PNG](https://commons.wikimedia.org/wiki/File:Xiyou.PNG) 做裁切、金线着色和背景合成；原图为 19 世纪《西遊原旨圖像》插图，Public Domain。
-- 头像和 About 页插图：[The Monkey King Songokū, from the Chinese novel Journey to the West](https://commons.wikimedia.org/wiki/File:%E5%AD%AB%E6%82%9F%E7%A9%BA-The_Monkey_King_Songok%C5%AB,_from_the_Chinese_novel_Journey_to_the_West_MET_DP135893.jpg)，Yashima Gakutei，CC0，via Wikimedia Commons。
+- 首页 hero 图、头像和 About 页插图：使用 Pollinations（Flux）生成的齐天大圣主题图，经过裁剪和背景合成。生成后已去掉服务水印，仅用于个人站点。
+- 若以后想换成具体的影视、游戏或画师作品，先确认图片授权，再替换 `assets/images/v3/wukong-hero.jpg`、`assets/img/avatar.png`、`static/images/wukong/wukong-art.jpg` 这三个文件。

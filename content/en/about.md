@@ -15,9 +15,9 @@ translationKey: "about"
 
 I'm **Scholar Wukong** — the Great Sage — a second-year Software Engineering student at the University of Electronic Science and Technology of China (UESTC).
 
-![Sun Wukong, the Monkey King](/images/wukong/met-wukong.jpg)
+![Sun Wukong, the Monkey King](/images/wukong/wukong-art.jpg)
 
-*The Monkey King Songokū, from the Chinese novel Journey to the West, Yashima Gakutei, CC0, via Wikimedia Commons.*
+*AI-generated illustration of Sun Wukong, the Great Sage.*
 
 I'm interested in understanding how software works from the ground up. Right now I'm learning C, computer systems, and web development, and I'm also getting into frontend development by building small projects.
 

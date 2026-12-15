@@ -31,7 +31,7 @@ fingerprintAlgorithm = "sha512"
 [homepage]
   layout = "landing"
   layoutSwitcher = false
-  homepageImage = "images/v3/welcome.png"
+  homepageImage = "images/v3/wukong-hero.jpg"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
