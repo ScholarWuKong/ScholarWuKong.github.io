@@ -1,131 +1,7 @@
-/* Custom homepage: a clean developer-style hero. */
-.wk-home {
-  max-width: 68rem;
-  margin: 3.25rem auto 0;
-}
-
-.wk-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-  gap: clamp(2rem, 6vw, 4rem);
-  align-items: center;
-  padding: 1rem 0 1.5rem;
-}
-
-.wk-kicker {
-  margin: 0 0 0.9rem;
-  color: rgb(var(--color-primary-600));
-  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-html.dark .wk-kicker {
-  color: rgb(var(--color-primary-400));
-}
-
-.wk-title {
-  margin: 0;
-  max-width: 15ch;
-  color: rgb(var(--color-neutral-900));
-  font-size: clamp(2.2rem, 4.3vw, 3.5rem);
-  font-weight: 850;
-  line-height: 1.08;
-  letter-spacing: -0.04em;
-  text-wrap: balance;
-}
-
-html.dark .wk-title {
-  color: rgb(var(--color-neutral-50));
-}
-
-.wk-lead {
-  max-width: 40rem;
-  margin: 1.25rem 0 0;
-  color: rgb(var(--color-neutral-600));
-  font-size: 1.08rem;
-  line-height: 1.75;
-}
-
-html.dark .wk-lead {
-  color: rgb(var(--color-neutral-300));
-}
-
-.wk-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.7rem;
-}
-
-.wk-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.68rem 1rem;
-  border-radius: 0.55rem;
-  background: rgb(var(--color-primary-600));
-  color: #fff;
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background 0.15s ease, border-color 0.15s ease;
-}
-
-.wk-btn:hover {
-  background: rgb(var(--color-primary-700));
-  color: #fff;
-}
-
-.wk-btn-outline {
-  border: 1px solid rgb(var(--color-neutral-300));
-  background: transparent;
-  color: rgb(var(--color-neutral-700));
-}
-
-.wk-btn-outline:hover {
-  border-color: rgb(var(--color-neutral-400));
-  background: rgb(var(--color-neutral-100));
-  color: rgb(var(--color-neutral-900));
-}
-
-html.dark .wk-btn-outline {
-  border-color: rgb(var(--color-neutral-600));
-  color: rgb(var(--color-neutral-200));
-}
-
-html.dark .wk-btn-outline:hover {
-  border-color: rgb(var(--color-neutral-500));
-  background: rgb(var(--color-neutral-700));
-  color: #fff;
-}
-
-.wk-artwork {
-  justify-self: end;
-  width: 100%;
-  max-width: 20rem;
-  margin: 0;
-}
-
-.wk-artwork img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid rgb(var(--color-neutral-200));
-  border-radius: 0.9rem;
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.16);
-}
-
-html.dark .wk-artwork img {
-  border-color: rgb(var(--color-neutral-700));
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-}
-
+/* Small gallery grid used on the About page. */
 .wk-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.25rem;
   margin: 2rem 0;
 }
@@ -155,21 +31,29 @@ html.dark .wk-gallery img {
   line-height: 1.5;
 }
 
+/* Let the illustration on the right of the Blowfish landing hero show
+   through without making the centered headline hard to read. */
+#landing-hero-background > div.absolute.inset-0 {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 250, 252, 0.94) 0%,
+    rgba(248, 250, 252, 0.78) 42%,
+    rgba(248, 250, 252, 0.24) 100%
+  ) !important;
+}
+
+html.dark #landing-hero-background > div.absolute.inset-0 {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 23, 42, 0.86) 0%,
+    rgba(15, 23, 42, 0.56) 55%,
+    rgba(15, 23, 42, 0.18) 100%
+  ) !important;
+}
+
 @media (max-width: 900px) {
-  .wk-home {
-    margin-top: 1.75rem;
-  }
-
-  .wk-hero {
-    grid-template-columns: 1fr;
-  }
-
-  .wk-artwork {
-    justify-self: start;
-  }
-
-  .wk-title {
-    max-width: none;
+  .wk-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

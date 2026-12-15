@@ -4,7 +4,7 @@
 
 - 英文主页：<https://scholarwukong.com/>
 - 中文主页：<https://scholarwukong.com/zh/>
-- 主题：Blowfish v3（自定义技术风首页、默认浅色、支持深色切换）
+- 主题：Blowfish v3（landing 首页、默认浅色、支持深色切换）
 - 功能：中英双语、站内搜索、标签/分类、RSS、阅读进度等
 - 仓库：<https://github.com/ScholarWuKong/ScholarWuKong.github.io>
 - 本地项目位置：`D:\ScholarWuKong\scholarwukong.com`
@@ -34,11 +34,11 @@ scholarwukong.com/
 ├─ assets/img/
 │  └─ logo.svg               # W 字母徽标（导航栏、favicon）
 ├─ assets/images/v3/         # 站点背景与默认文章卡片图
-├─ assets/css/custom.css     # 自定义首页样式
-├─ layouts/partials/home/    # 自定义首页模板（custom.html）
+├─ assets/css/custom.css     # About 页图集样式
+├─ layouts/partials/extend-head.html  # 生产环境注册 Service Worker
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
-├─ static/                   # favicon、manifest 和 /images/wukong 插画
+├─ static/                   # favicon、manifest、sw.js 和 /images/wukong 插画
 ├─ .github/workflows/         # GitHub Pages 自动部署
 └─ preview.cmd               # Windows 本地预览脚本
 ```
@@ -93,7 +93,7 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 - 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `Wukong`、中文 `悟空`）。
 - 顶部图标：`assets/img/logo.svg`；favicon 与 `static/site.webmanifest` 使用同一套 W 字母图标。
 - 默认深/浅色：`defaultAppearance`。
-- 首页布局：`[homepage] layout` 当前为 `custom`；自定义首页模板在 `layouts/partials/home/custom.html`，样式在 `assets/css/custom.css`。也可切回主题自带的 `profile`、`landing`、`hero`、`card`、`background`。
+- 首页布局：`[homepage] layout` 当前为 Blowfish 自带的 `landing`；首页主图通过 `content/*/_index.md` 的 `heroImage` 指定，也可切到 `profile`、`hero`、`card`、`background`。
 - 首页文案：`content/en/_index.md` 和 `content/zh/_index.md` 里的 `title`、`heroCaption`、`heroLead`、`heroButtons`。
 - 作者名、一句话简介、社交链接：`config/_default/languages.en.toml` 和 `languages.zh.toml` 里的 `[params.author]`。
 - 首页正文：`content/en/_index.md` 和 `content/zh/_index.md`。
@@ -131,9 +131,10 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 ## 图片来源
 
-- 首页右侧主视觉：`static/images/wukong/pavilion.jpg`，站长提供的齐天大圣插画。
-- About 页图集：`static/images/wukong/cave.jpg` 和 `portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
+- 首页主图：`assets/images/wukong/ink-hero.jpg`，用站长提供的水墨齐天大圣图合成；来源图是站长提供的插画。
+- About 页图集：`static/images/wukong/pavilion.jpg`、`cave.jpg`、`portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
 - 站点图标：`assets/img/logo.svg`，自绘的 W 字母 + 代码光标徽标，用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
 - 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。
-- 两张插画的展示位置分别在 `layouts/partials/home/custom.html` 和 `content/*/about.md` 中。
+- 首页主图由 `content/*/_index.md` 的 `heroImage` 指定，图集在 `content/*/about.md` 中维护。
+- 站内加入了 `static/sw.js`（通过 `layouts/partials/extend-head.html` 在生产环境注册），页面导航会优先走网络，避免浏览器一直显示旧版本；主题 CSS/JS 本身带指纹。GitHub Pages 的 CDN 仍可能在部署后短暂缓存旧页面，第一次可用强制刷新。

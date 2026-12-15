@@ -19,6 +19,10 @@ I'm **Scholar Wukong**, a second-year Software Engineering student at the Univer
 
 <div class="wk-gallery">
   <figure>
+    <img src="/images/wukong/pavilion.jpg" alt="Sun Wukong at a pavilion by a lotus pond" width="720" height="1280" loading="lazy">
+    <figcaption>Sun Wukong</figcaption>
+  </figure>
+  <figure>
     <img src="/images/wukong/cave.jpg" alt="Sun Wukong in a cave with swords" width="900" height="1600" loading="lazy">
     <figcaption>Sun Wukong</figcaption>
   </figure>

@@ -19,6 +19,10 @@ translationKey: "about"
 
 <div class="wk-gallery">
   <figure>
+    <img src="/images/wukong/pavilion.jpg" alt="水榭荷花池边的齐天大圣" width="720" height="1280" loading="lazy">
+    <figcaption>齐天大圣</figcaption>
+  </figure>
+  <figure>
     <img src="/images/wukong/cave.jpg" alt="洞穴剑阵中的齐天大圣" width="900" height="1600" loading="lazy">
     <figcaption>齐天大圣</figcaption>
   </figure>
