@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Code and systems">
+  <defs>
+    <linearGradient id="tg-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b14"/>
+      <stop offset="0.55" stop-color="#0b1628"/>
+      <stop offset="1" stop-color="#10233f"/>
+    </linearGradient>
+    <radialGradient id="tg-glow" cx="78%" cy="22%" r="65%">
+      <stop offset="0" stop-color="#2563eb" stop-opacity="0.34"/>
+      <stop offset="0.55" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tg-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#334155" stroke-width="1" opacity="0.45"/>
+    </pattern>
+    <filter id="tg-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#tg-bg)"/>
+  <rect width="1200" height="630" fill="url(#tg-grid)"/>
+  <rect width="1200" height="630" fill="url(#tg-glow)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#38bdf8" stroke-width="2" opacity="0.45">
+    <path d="M0 462H228L276 414H404"/>
+    <path d="M0 166H150L198 118H322"/>
+    <path d="M966 630V548L1014 500H1200"/>
+    <path d="M1068 0V94L1116 142H1200"/>
+  </g>
+  <g fill="#60a5fa">
+    <circle cx="404" cy="414" r="5"/>
+    <circle cx="322" cy="118" r="5"/>
+    <circle cx="966" cy="548" r="5"/>
+    <circle cx="1068" cy="94" r="5"/>
+  </g>
+
+  <!-- abstract code window -->
+  <g filter="url(#tg-shadow)">
+    <rect x="682" y="128" width="438" height="386" rx="20" fill="#0a1322" stroke="#1e3a8a" stroke-width="2"/>
+    <rect x="682" y="128" width="438" height="52" rx="20" fill="#111d32"/>
+    <rect x="682" y="160" width="438" height="20" fill="#111d32"/>
+    <circle cx="712" cy="154" r="6" fill="#f87171"/>
+    <circle cx="735" cy="154" r="6" fill="#fbbf24"/>
+    <circle cx="758" cy="154" r="6" fill="#4ade80"/>
+    <rect x="786" y="145" width="220" height="18" rx="9" fill="#233150"/>
+    <g fill="#94a3b8" opacity="0.75">
+      <rect x="712" y="212" width="38" height="10" rx="5"/>
+      <rect x="758" y="212" width="168" height="10" rx="5" fill="#60a5fa"/>
+      <rect x="934" y="212" width="42" height="10" rx="5"/>
+    </g>
+    <g opacity="0.88">
+      <rect x="712" y="252" width="140" height="10" rx="5" fill="#3b82f6"/>
+      <rect x="860" y="252" width="96" height="10" rx="5" fill="#38bdf8"/>
+      <rect x="712" y="280" width="86" height="10" rx="5" fill="#64748b"/>
+      <rect x="806" y="280" width="184" height="10" rx="5" fill="#60a5fa"/>
+      <rect x="712" y="308" width="72" height="10" rx="5" fill="#64748b"/>
+      <rect x="792" y="308" width="132" height="10" rx="5" fill="#22c55e"/>
+      <rect x="932" y="308" width="62" height="10" rx="5" fill="#64748b"/>
+      <rect x="746" y="336" width="230" height="10" rx="5" fill="#3b82f6"/>
+      <rect x="746" y="364" width="118" height="10" rx="5" fill="#38bdf8"/>
+      <rect x="746" y="392" width="188" height="10" rx="5" fill="#60a5fa"/>
+      <rect x="746" y="420" width="72" height="10" rx="5" fill="#64748b"/>
+      <rect x="826" y="420" width="104" height="10" rx="5" fill="#22c55e"/>
+    </g>
+    <g fill="#64748b" opacity="0.45">
+      <circle cx="712" cy="460" r="4"/>
+      <circle cx="730" cy="460" r="4"/>
+      <circle cx="748" cy="460" r="4"/>
+    </g>
+  </g>
+</svg>

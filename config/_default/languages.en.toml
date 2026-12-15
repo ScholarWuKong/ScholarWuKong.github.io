@@ -10,13 +10,13 @@ contentDir = "content/en"
   isoCode = "en"
   rtl = false
   dateFormat = "2 January 2006"
-  description = "Personal website of Scholar Wukong, the Great Sage — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
+  description = "Personal website of Scholar Wukong — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
 
   [params.author]
     name = "Scholar Wukong"
-    image = "img/avatar.png"
+    image = "img/jingu.svg"
     imageQuality = 90
-    headline = "The Great Sage · Software Engineering student at UESTC"
+    headline = "Software Engineering student at UESTC"
     bio = "Software Engineering undergraduate at the University of Electronic Science and Technology of China. I write about what I'm learning — C, computer systems, web development — and the things I build along the way."
     links = [
       { github = "https://github.com/scholarwukong" },

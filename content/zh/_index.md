@@ -1,8 +1,8 @@
 ---
-title: "齐天大圣的代码、系统与学习笔记。"
-description: "Scholar Wukong（齐天大圣）的个人网站：电子科技大学软件工程本科生，写代码、计算机系统和学习笔记。中英双语。"
-heroCaption: "齐天大圣 · 花果山 · 电子科技大学软件工程"
-heroLead: "俺老孙是电子科技大学软件工程专业本科生，正在从底层开始学着理解软件是怎么工作的，并把想明白的东西写下来。这里有文章、项目笔记，也有整理出来的学习资料。"
+title: "代码、系统与学习笔记。"
+description: "Scholar Wukong 的个人网站：电子科技大学软件工程本科生，写代码、计算机系统和学习笔记。中英双语。"
+heroCaption: "电子科技大学 · 软件工程"
+heroLead: "我是电子科技大学软件工程专业本科生，正在从底层开始理解软件是怎么工作的。这里记录我写的代码、学过的系统和做过的小项目，也整理了一些学习资料。"
 heroButtons:
   - label: "阅读文章"
     url: "/zh/posts/"
@@ -12,7 +12,6 @@ heroButtons:
   - label: "关于我"
     url: "/zh/about/"
     style: "outline"
-heroImage: "images/v3/wukong-hero.jpg"
 translationKey: "home"
 ---
 
@@ -38,5 +37,5 @@ translationKey: "home"
 {{< /feature-grid >}}
 
 {{< alert >}}
-**学习资料仓库已开源——俺老孙的“真经阁”。** 课程资料与复习笔记整理在 [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC)，个人网站和仓库会一起持续更新。
+**学习资料仓库已开源。** 课程资料与复习笔记整理在 [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC)，个人网站和仓库会一起持续更新。
 {{< /alert >}}

@@ -1,7 +1,7 @@
 # -- Theme options --
 # See https://blowfish.page/docs/configuration/
 
-colorScheme = "burufugu"
+colorScheme = "github"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
@@ -12,7 +12,7 @@ enableCodeCopy = true
 enableStructuredBreadcrumbs = true
 
 mainSections = ["posts"]
-defaultFeaturedImage = "images/v3/wukong-hero.jpg"
+defaultFeaturedImage = "images/v3/tech-grid.svg"
 defaultBackgroundImage = "images/v3/site-background.svg"
 backgroundCanvas = true
 hotlinkFeatureImage = false
@@ -31,7 +31,6 @@ fingerprintAlgorithm = "sha512"
 [homepage]
   layout = "landing"
   layoutSwitcher = false
-  homepageImage = "images/v3/wukong-hero.jpg"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true

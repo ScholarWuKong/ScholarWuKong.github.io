@@ -13,11 +13,7 @@ showTaxonomies: false
 translationKey: "about"
 ---
 
-I'm **Scholar Wukong** — the Great Sage — a second-year Software Engineering student at the University of Electronic Science and Technology of China (UESTC).
-
-![Sun Wukong, the Monkey King](/images/wukong/wukong-art.jpg)
-
-*AI-generated illustration of Sun Wukong, the Great Sage.*
+I'm **Scholar Wukong**, a second-year Software Engineering student at the University of Electronic Science and Technology of China (UESTC).
 
 I'm interested in understanding how software works from the ground up. Right now I'm learning C, computer systems, and web development, and I'm also getting into frontend development by building small projects.
 

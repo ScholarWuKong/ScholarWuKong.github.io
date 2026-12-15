@@ -10,13 +10,13 @@ contentDir = "content/zh"
   isoCode = "zh-CN"
   rtl = false
   dateFormat = "2006-01-02"
-  description = "Scholar Wukong（齐天大圣）的个人网站：电子科技大学软件工程本科生，写代码、计算机系统和学习笔记。中英双语。"
+  description = "Scholar Wukong 的个人网站：电子科技大学软件工程本科生，写代码、计算机系统和学习笔记。中英双语。"
 
   [params.author]
     name = "Scholar Wukong"
-    image = "img/avatar.png"
+    image = "img/jingu.svg"
     imageQuality = 90
-    headline = "齐天大圣 · 电子科技大学软件工程本科生"
+    headline = "电子科技大学软件工程本科生"
     bio = "电子科技大学软件工程专业本科生。这里记录我在学的东西——C 语言、计算机系统、Web 开发，以及做出来的小项目。"
     links = [
       { github = "https://github.com/scholarwukong" },
