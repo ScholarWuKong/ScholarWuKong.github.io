@@ -4,10 +4,11 @@
 
 - 英文主页：<https://scholarwukong.com/>
 - 中文主页：<https://scholarwukong.com/zh/>
-- 主题：Blowfish v3（个人资料首页、卡片文章列表、默认深色、支持浅色切换）
+- 主题：Blowfish v3（landing 首页、默认浅色、支持深色切换）
 - 功能：中英双语、站内搜索、标签/分类、RSS、阅读进度等
 - 仓库：<https://github.com/ScholarWuKong/ScholarWuKong.github.io>
 - 本地项目位置：`D:\ScholarWuKong\scholarwukong.com`
+- 学习资料仓库：<https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC>
 
 ## 目录结构
 
@@ -33,6 +34,7 @@ scholarwukong.com/
 ├─ assets/img/
 │  ├─ avatar.png             # 首页头像
 │  └─ featured.png           # 文章卡片默认封面图
+├─ assets/images/v3/         # 来自 Blowfish 官方示例的 landing 背景与 hero 图
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
 ├─ static/                   # favicon 等静态文件
@@ -86,12 +88,17 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 
 ## 修改外观与首页
 
-- 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（可选 `ocean`、`blowfish`、`autumn`、`neon` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
+- 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（当前 `burufugu`，可选 `ocean`、`blowfish`、`autumn`、`neon` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
 - 默认深/浅色：`defaultAppearance`。
-- 首页布局：`[homepage] layout`（当前 `profile`；也可用 `hero`、`card`、`background`、`landing`）。
+- 首页布局：`[homepage] layout`（当前 `landing`；也可用 `profile`、`hero`、`card`、`background`）。
 - 用户头像：`assets/img/avatar.png`。
 - 作者名、一句话简介、社交链接：`config/_default/languages.en.toml` 和 `languages.zh.toml` 里的 `[params.author]`。
 - 首页正文：`content/en/_index.md` 和 `content/zh/_index.md`。
+
+## 学习资料仓库
+
+课程资料和学习笔记放在同一父目录下的 `ScholarWuKong-In-UESTC`，GitHub 仓库为
+<https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC>。网站导航、首页按钮、首页卡片和关于页都放了入口。
 
 ## 发布更新
 

@@ -4,9 +4,15 @@
   weight = 10
 
 [[main]]
+  name = "Resources"
+  pre = "graduation-cap"
+  url = "https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC"
+  weight = 20
+
+[[main]]
   name = "About"
   pageRef = "about"
-  weight = 20
+  weight = 30
 
 [[main]]
   identifier = "github"

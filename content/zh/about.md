@@ -20,3 +20,5 @@ translationKey: "about"
 这个网站是我的笔记本，也是我在互联网上的一个落脚点。我会用中文和英文写东西——一半是练习英文，一半是把零散的笔记放在一起。如果这里的内容对你有帮助，或者你想聊聊代码、学习，欢迎通过 [GitHub](https://github.com/scholarwukong) 找我。
 
 更多内容以后再补。
+
+我的课程资料和学习笔记整理在 [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC)。

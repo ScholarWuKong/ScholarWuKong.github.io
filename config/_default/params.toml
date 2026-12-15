@@ -1,9 +1,9 @@
 # -- Theme options --
 # See https://blowfish.page/docs/configuration/
 
-colorScheme = "ocean"
-defaultAppearance = "dark"
-autoSwitchAppearance = true
+colorScheme = "burufugu"
+defaultAppearance = "light"
+autoSwitchAppearance = false
 
 enableSearch = true
 enableCodeCopy = true
@@ -11,6 +11,8 @@ enableStructuredBreadcrumbs = true
 
 mainSections = ["posts"]
 defaultFeaturedImage = "img/featured.png"
+defaultBackgroundImage = "images/v3/site-background.svg"
+backgroundCanvas = true
 hotlinkFeatureImage = false
 fingerprintAlgorithm = "sha512"
 
@@ -25,8 +27,9 @@ fingerprintAlgorithm = "sha512"
   showScrollToTop = true
 
 [homepage]
-  layout = "profile"
+  layout = "landing"
   layoutSwitcher = false
+  homepageImage = "images/v3/welcome.png"
   showRecent = true
   showRecentItems = 6
   showMoreLink = true
