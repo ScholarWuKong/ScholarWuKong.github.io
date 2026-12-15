@@ -9,6 +9,6 @@ heroButtons:
   - label: "Learning Resources"
     url: "https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC"
     style: "outline"
-heroImage: "images/wukong/ink-hero.jpg"
+heroImage: "images/wukong/landscape-hero.jpg"
 translationKey: "home"
 ---

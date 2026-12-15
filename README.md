@@ -131,8 +131,8 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 ## 图片来源
 
-- 首页主图：`assets/images/wukong/ink-hero.jpg`，用站长提供的水墨齐天大圣图合成；来源图是站长提供的插画。
-- About 页图集：`static/images/wukong/pavilion.jpg`、`cave.jpg`、`portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
+- 首页主图：`assets/images/wukong/landscape-hero.jpg`，站长提供的横幅插画。
+- About 页图集：`static/images/wukong/ink.jpg`、`pavilion.jpg`、`cave.jpg`、`portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
 - 站点图标：`assets/img/logo.svg`，自绘的 W 字母 + 代码光标徽标，用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
 - 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。

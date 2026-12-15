@@ -1,7 +1,7 @@
 /* Small gallery grid used on the About page. */
 .wk-gallery {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
   margin: 2rem 0;
 }
@@ -49,12 +49,6 @@ html.dark #landing-hero-background > div.absolute.inset-0 {
     rgba(15, 23, 42, 0.56) 55%,
     rgba(15, 23, 42, 0.18) 100%
   ) !important;
-}
-
-@media (max-width: 900px) {
-  .wk-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 640px) {
