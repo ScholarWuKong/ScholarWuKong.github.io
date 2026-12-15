@@ -36,6 +36,11 @@ translationKey: "about"
   </figure>
 </div>
 
+<figure class="wk-poster">
+  <img src="/images/wukong/wu-poster.jpg" alt="扛着金箍棒、披着红披风的齐天大圣水彩插画" width="900" height="1350" loading="lazy">
+  <figcaption>海报：WU Creative Painting Studio。</figcaption>
+</figure>
+
 我对“软件到底是怎么跑起来的”感兴趣，正在学 C 语言、计算机系统和 Web 开发，也在通过做一些小项目来接触前端开发。
 
 这个网站是我的笔记本，也是我在互联网上的一个落脚点。我会用中文和英文写东西——一半是练习英文，一半是把零散的笔记放在一起。如果这里的内容对你有帮助，或者你想聊聊代码、学习，欢迎通过 [GitHub](https://github.com/scholarwukong) 找我。

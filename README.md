@@ -32,10 +32,11 @@ scholarwukong.com/
 │     ├─ posts/              # 中文文章
 │     └─ about.md
 ├─ assets/img/
-│  └─ logo.svg               # W 字母徽标（导航栏、favicon）
+│  └─ logo.svg               # 金箍图标（导航栏、favicon）
 ├─ assets/images/v3/         # 站点背景与默认文章卡片图
 ├─ assets/css/custom.css     # About 页图集样式
 ├─ layouts/partials/extend-head.html  # 生产环境注册 Service Worker
+├─ layouts/partials/favicons.html     # 带版本参数的图标声明
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
 ├─ static/                   # favicon、manifest、sw.js 和 /images/wukong 插画
@@ -91,7 +92,7 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 
 - 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（当前 `github`，可选 `ocean`、`blowfish`、`autumn`、`neon`、`terminal` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
 - 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `Wukong`、中文 `悟空`）。
-- 顶部图标：`assets/img/logo.svg`；favicon 与 `static/site.webmanifest` 使用同一套 W 字母图标。
+- 顶部图标：`assets/img/logo.svg`；favicon 与 `static/site.webmanifest` 使用同一套金箍图标。
 - 默认深/浅色：`defaultAppearance`。
 - 首页布局：`[homepage] layout` 当前为 Blowfish 自带的 `landing`；首页主图通过 `content/*/_index.md` 的 `heroImage` 指定，也可切到 `profile`、`hero`、`card`、`background`。
 - 首页文案：`content/en/_index.md` 和 `content/zh/_index.md` 里的 `title`、`heroCaption`、`heroLead`、`heroButtons`。
@@ -132,8 +133,8 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 ## 图片来源
 
 - 首页主图：`assets/images/wukong/landscape-hero.jpg`，站长提供的横幅插画。
-- About 页图集：`static/images/wukong/ink.jpg`、`pavilion.jpg`、`cave.jpg`、`portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
-- 站点图标：`assets/img/logo.svg`，自绘的 W 字母 + 代码光标徽标，用于导航栏 Logo、favicon 和 PWA 图标。
+- About 页图集：`static/images/wukong/ink.jpg`、`pavilion.jpg`、`cave.jpg`、`portrait.jpg`、`wu-poster.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名，`wu-poster.jpg` 带有 **WU Creative Painting Studio** 署名。
+- 站点图标：`assets/img/logo.svg`，站点自绘的金箍图标（金色圆环加两枚卷曲），用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
 - 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。
 - 首页主图由 `content/*/_index.md` 的 `heroImage` 指定，图集在 `content/*/about.md` 中维护。

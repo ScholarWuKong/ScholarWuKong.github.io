@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Golden headband">
+  <defs>
+    <linearGradient id="hb-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#121a2b"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="hb-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="0.2" stop-color="#ffd666"/>
+      <stop offset="0.5" stop-color="#e6a530"/>
+      <stop offset="0.8" stop-color="#b36b15"/>
+      <stop offset="1" stop-color="#6f3d08"/>
+    </linearGradient>
+    <linearGradient id="hb-gold2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe7a0"/>
+      <stop offset="0.55" stop-color="#d28e2a"/>
+      <stop offset="1" stop-color="#7c4a0d"/>
+    </linearGradient>
+    <filter id="hb-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <filter id="hb-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#hb-bg)" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="256" cy="256" r="212" fill="none" stroke="#f4c85d" stroke-opacity="0.13" stroke-width="2"/>
+
+  <g filter="url(#hb-shadow)">
+    <ellipse cx="256" cy="244" rx="184" ry="94" fill="none" stroke="url(#hb-gold)" stroke-width="34"/>
+    <!-- top highlight -->
+    <path d="M 108 204 C 142 151 198 141 256 141 C 314 141 370 151 404 204"
+          fill="none" stroke="#fff3c0" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <!-- front left curl -->
+    <path d="M 256 330 C 224 330 198 315 198 286 C 198 259 227 245 250 260 C 269 273 265 298 245 302"
+          fill="none" stroke="url(#hb-gold2)" stroke-width="26" stroke-linecap="round"/>
+    <!-- front right curl -->
+    <path d="M 256 330 C 288 330 314 315 314 286 C 314 259 285 245 262 260 C 243 273 247 298 267 302"
+          fill="none" stroke="url(#hb-gold2)" stroke-width="26" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#hb-glow)" opacity="0.75">
+    <circle cx="98" cy="196" r="4" fill="#fff1b0"/>
+    <circle cx="414" cy="196" r="3" fill="#fff1b0"/>
+    <circle cx="132" cy="140" r="2.5" fill="#ffe38e"/>
+  </g>
+</svg>

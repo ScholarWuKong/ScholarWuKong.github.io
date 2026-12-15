@@ -31,6 +31,33 @@ html.dark .wk-gallery img {
   line-height: 1.5;
 }
 
+.wk-poster {
+  max-width: 24rem;
+  margin: 2.5rem auto 0;
+}
+
+.wk-poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgb(var(--color-neutral-200));
+  border-radius: 0.75rem;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
+}
+
+html.dark .wk-poster img {
+  border-color: rgb(var(--color-neutral-700));
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.wk-poster figcaption {
+  margin-top: 0.6rem;
+  color: rgb(var(--color-neutral-500));
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
 /* Let the illustration on the right of the Blowfish landing hero show
    through without making the centered headline hard to read. */
 #landing-hero-background > div.absolute.inset-0 {
