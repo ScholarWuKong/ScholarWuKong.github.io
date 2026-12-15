@@ -13,7 +13,11 @@ showTaxonomies: false
 translationKey: "about"
 ---
 
-我是 **Scholar Wukong**，电子科技大学软件工程专业本科生，现在读大二。
+我是 **Scholar Wukong**，也可以叫我齐天大圣，电子科技大学软件工程专业本科生，现在读大二。
+
+![齐天大圣孙悟空](/images/wukong/met-wukong.jpg)
+
+*《西游记》中的孙悟空，Yashima Gakutei 绘，CC0，来自 Wikimedia Commons。*
 
 我对“软件到底是怎么跑起来的”感兴趣，正在学 C 语言、计算机系统和 Web 开发，也在通过做一些小项目来接触前端开发。
 

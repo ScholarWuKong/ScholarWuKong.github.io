@@ -5,12 +5,14 @@ colorScheme = "burufugu"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
+Logo = "img/avatar.png"
+
 enableSearch = true
 enableCodeCopy = true
 enableStructuredBreadcrumbs = true
 
 mainSections = ["posts"]
-defaultFeaturedImage = "img/featured.png"
+defaultFeaturedImage = "images/v3/wukong-hero.jpg"
 defaultBackgroundImage = "images/v3/site-background.svg"
 backgroundCanvas = true
 hotlinkFeatureImage = false

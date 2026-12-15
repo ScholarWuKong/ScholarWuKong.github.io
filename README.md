@@ -32,9 +32,9 @@ scholarwukong.com/
 │     ├─ posts/              # 中文文章
 │     └─ about.md
 ├─ assets/img/
-│  ├─ avatar.png             # 首页头像
-│  └─ featured.png           # 文章卡片默认封面图
-├─ assets/images/v3/         # 来自 Blowfish 官方示例的 landing 背景与 hero 图
+│  ├─ avatar.png             # 头像（齐天大圣古版画裁切）
+│  └─ featured.png           # 旧版备用封面图
+├─ assets/images/v3/         # landing 背景、hero 图与 Wukong 主题图
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
 ├─ static/                   # favicon 等静态文件
@@ -79,7 +79,7 @@ showTableOfContents: false
 
 - 写草稿时 `draft: true`，发布时改成 `false`。
 - 文章内图片放 `static/images/`，正文里用 `![说明](/images/xxx.png)`。
-- 文章封面/卡片图片：在 `assets/img/` 放图片，并在 front matter 写 `featureimage: "img/cover.png"`；不写则使用默认封面 `assets/img/featured.png`。
+- 文章封面/卡片图片：在 `assets/` 下放图片，并在 front matter 写 `featureimage: "img/cover.png"`；不写则使用默认封面 `images/v3/wukong-hero.jpg`。
 - 页面顶部会自动显示阅读进度、目录、阅读时间；关于页已在 front matter 里关闭了这些。
 
 ## 站内搜索
@@ -125,3 +125,10 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 ## 主题来源
 
 主题文件来自 [nunocoracao/blowfish](https://github.com/nunocoracao/blowfish)（MIT）。当前保存的是 2026-12-15 的 `main`（commit `4d8fa26`）。升级时用新版主题文件替换 `themes/blowfish/` 后重新构建即可。
+
+## 图片来源
+
+网站里的孙悟空形象来自 Wikimedia Commons 上可自由使用的古版画，不是现代影视作品截图：
+
+- 首页 hero 图：基于 [File:Xiyou.PNG](https://commons.wikimedia.org/wiki/File:Xiyou.PNG) 做裁切、金线着色和背景合成；原图为 19 世纪《西遊原旨圖像》插图，Public Domain。
+- 头像和 About 页插图：[The Monkey King Songokū, from the Chinese novel Journey to the West](https://commons.wikimedia.org/wiki/File:%E5%AD%AB%E6%82%9F%E7%A9%BA-The_Monkey_King_Songok%C5%AB,_from_the_Chinese_novel_Journey_to_the_West_MET_DP135893.jpg)，Yashima Gakutei，CC0，via Wikimedia Commons。

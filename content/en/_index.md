@@ -1,8 +1,8 @@
 ---
-title: "Notes on code, systems & learning."
-description: "Personal website of Scholar Wukong — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
-heroCaption: "Scholar Wukong · UESTC Software Engineering"
-heroLead: "Software Engineering undergraduate at UESTC. I'm learning how software works from the ground up — C, computer systems, web development — and writing down what I figure out. Notes, projects and study resources, in English and 中文."
+title: "The Great Sage's notes on code, systems & learning."
+description: "Personal website of Scholar Wukong, the Great Sage — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
+heroCaption: "The Great Sage · UESTC Software Engineering"
+heroLead: "Software Engineering undergraduate at UESTC — the Great Sage's journey through code, systems and learning. Notes, projects and study resources, in English and 中文."
 heroButtons:
   - label: "Read posts"
     url: "/posts/"
@@ -12,7 +12,7 @@ heroButtons:
   - label: "About me"
     url: "/about/"
     style: "outline"
-heroImage: "images/v3/welcome.png"
+heroImage: "images/v3/wukong-hero.jpg"
 translationKey: "home"
 ---
 
@@ -38,5 +38,5 @@ Code, projects and experiments.
 {{< /feature-grid >}}
 
 {{< alert >}}
-**Learning Resources are now open source.** Course materials and review notes live in [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC). This site and the repository will keep growing together.
+**Learning Resources are now open source — the Great Sage's library.** Course materials and review notes live in [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC). This site and the repository will keep growing together.
 {{< /alert >}}
