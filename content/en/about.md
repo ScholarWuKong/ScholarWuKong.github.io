@@ -1,0 +1,18 @@
+---
+title: "About"
+date: 2026-12-15
+lastmod: 2026-12-15
+ShowToc: false
+ShowReadingTime: false
+ShowBreadCrumbs: false
+hideMeta: true
+translationKey: "about"
+---
+
+I'm **Scholar Wukong**, a second-year Software Engineering student at the University of Electronic Science and Technology of China (UESTC).
+
+I'm interested in understanding how software works from the ground up. Right now I'm learning C, computer systems, and web development, and I'm also getting into frontend development by building small projects.
+
+This site is my notebook and my home on the web. I write in both English and Chinese — partly to practice English, partly to keep my notes in one place. If something here is useful to you, or if you'd like to talk about code, studying, or anything in between, you can find me on [GitHub](https://github.com/scholarwukong).
+
+More about me is coming soon.
