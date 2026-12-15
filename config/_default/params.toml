@@ -2,7 +2,7 @@
 # See https://blowfish.page/docs/configuration/
 
 colorScheme = "github"
-defaultAppearance = "light"
+defaultAppearance = "dark"
 autoSwitchAppearance = false
 
 Logo = "img/logo.png"

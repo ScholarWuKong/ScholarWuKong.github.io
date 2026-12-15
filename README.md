@@ -4,7 +4,7 @@
 
 - 英文主页：<https://scholarwukong.com/>
 - 中文主页：<https://scholarwukong.com/zh/>
-- 主题：Blowfish v3（landing 首页、默认浅色、支持深色切换）
+- 主题：Blowfish v3（landing 首页、默认深色、支持浅色切换）
 - 功能：中英双语、站内搜索、标签/分类、RSS、阅读进度等
 - 仓库：<https://github.com/ScholarWuKong/ScholarWuKong.github.io>
 - 本地项目位置：`D:\ScholarWuKong\scholarwukong.com`
