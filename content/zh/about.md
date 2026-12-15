@@ -15,6 +15,19 @@ translationKey: "about"
 
 我是 **Scholar Wukong**，电子科技大学软件工程专业本科生，现在读大二。
 
+## 图集
+
+<div class="wk-gallery">
+  <figure>
+    <img src="/images/wukong/cave.jpg" alt="洞穴剑阵中的齐天大圣" width="900" height="1600" loading="lazy">
+    <figcaption>齐天大圣</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/wukong/portrait.jpg" alt="齐天大圣特写，图片署名 BY ANDY" width="1000" height="1767" loading="lazy">
+    <figcaption>齐天大圣 · 图片署名 BY ANDY</figcaption>
+  </figure>
+</div>
+
 我对“软件到底是怎么跑起来的”感兴趣，正在学 C 语言、计算机系统和 Web 开发，也在通过做一些小项目来接触前端开发。
 
 这个网站是我的笔记本，也是我在互联网上的一个落脚点。我会用中文和英文写东西——一半是练习英文，一半是把零散的笔记放在一起。如果这里的内容对你有帮助，或者你想聊聊代码、学习，欢迎通过 [GitHub](https://github.com/scholarwukong) 找我。

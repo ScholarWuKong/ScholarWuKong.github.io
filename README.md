@@ -38,7 +38,7 @@ scholarwukong.com/
 ├─ layouts/partials/home/    # 自定义首页模板（custom.html）
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
-├─ static/                   # favicon 等静态文件
+├─ static/                   # favicon、manifest 和 /images/wukong 插画
 ├─ .github/workflows/         # GitHub Pages 自动部署
 └─ preview.cmd               # Windows 本地预览脚本
 ```
@@ -131,9 +131,9 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 ## 图片来源
 
-当前站点没有使用 AI 生成的人物图，也没有使用影视、游戏截图或古版画：
-
+- 首页右侧主视觉：`static/images/wukong/pavilion.jpg`，站长提供的齐天大圣插画。
+- About 页图集：`static/images/wukong/cave.jpg` 和 `portrait.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名。
 - 站点图标：`assets/img/logo.svg`，自绘的 W 字母 + 代码光标徽标，用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
 - 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。
-- 首页的代码卡片由 `layouts/partials/home/custom.html` 和 `assets/css/custom.css` 实现，不是图片。
+- 两张插画的展示位置分别在 `layouts/partials/home/custom.html` 和 `content/*/about.md` 中。

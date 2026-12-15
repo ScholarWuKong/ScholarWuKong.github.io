@@ -15,6 +15,19 @@ translationKey: "about"
 
 I'm **Scholar Wukong**, a second-year Software Engineering student at the University of Electronic Science and Technology of China (UESTC).
 
+## Gallery
+
+<div class="wk-gallery">
+  <figure>
+    <img src="/images/wukong/cave.jpg" alt="Sun Wukong in a cave with swords" width="900" height="1600" loading="lazy">
+    <figcaption>Sun Wukong</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/wukong/portrait.jpg" alt="Sun Wukong portrait, artwork signed BY ANDY" width="1000" height="1767" loading="lazy">
+    <figcaption>Sun Wukong — artwork signed BY ANDY</figcaption>
+  </figure>
+</div>
+
 I'm interested in understanding how software works from the ground up. Right now I'm learning C, computer systems, and web development, and I'm also getting into frontend development by building small projects.
 
 This site is my notebook and my home on the web. I write in both English and Chinese — partly to practice English, partly to keep my notes in one place. If something here is useful to you, or if you'd like to talk about code, studying, or anything in between, you can find me on [GitHub](https://github.com/scholarwukong).
