@@ -1,0 +1,8 @@
+{{ if .Site.Params.Author.links }}
+  <div class="wk-footer-social mt-8 flex flex-col items-center gap-2">
+    <p class="m-0 text-xs uppercase tracking-wider text-neutral-400 dark:text-neutral-500">
+      {{ cond (eq .Site.Language.Lang "zh") "关注我" "Follow me" }}
+    </p>
+    {{ partial "author-links.html" . }}
+  </div>
+{{ end }}

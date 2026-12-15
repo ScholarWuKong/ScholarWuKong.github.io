@@ -48,3 +48,19 @@ translationKey: "about"
 更多内容以后再补。
 
 我的课程资料和学习笔记整理在 [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC)。
+
+## 关注我
+
+- [GitHub](https://github.com/scholarwukong)
+- [B站](https://space.bilibili.com/524500360)
+- [知乎](https://www.zhihu.com/people/85-45-51-34-2)
+- [小红书](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
+
+<a id="wechat"></a>
+
+### 微信公众号
+
+<figure class="wk-wechat">
+  <img src="/images/wechat/wechat-qr.jpg" alt="础润集微信公众号二维码" width="258" height="258" loading="lazy">
+  <figcaption>微信公众号：础润集</figcaption>
+</figure>

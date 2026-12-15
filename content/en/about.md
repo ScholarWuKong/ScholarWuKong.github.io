@@ -48,3 +48,19 @@ This site is my notebook and my home on the web. I write in both English and Chi
 More about me is coming soon.
 
 My course materials and study notes are open-sourced in [ScholarWuKong-In-UESTC](https://github.com/ScholarWuKong/ScholarWuKong-In-UESTC).
+
+## Follow
+
+- [GitHub](https://github.com/scholarwukong)
+- [Bilibili](https://space.bilibili.com/524500360)
+- [Zhihu](https://www.zhihu.com/people/85-45-51-34-2)
+- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
+
+<a id="wechat"></a>
+
+### WeChat Official Account
+
+<figure class="wk-wechat">
+  <img src="/images/wechat/wechat-qr.jpg" alt="础润集 WeChat Official Account QR code" width="258" height="258" loading="lazy">
+  <figcaption>础润集 · Scan to follow on WeChat</figcaption>
+</figure>

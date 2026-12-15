@@ -58,6 +58,46 @@ html.dark .wk-poster img {
   text-align: center;
 }
 
+/* WeChat official account QR code on the About page. */
+.wk-wechat {
+  max-width: 17rem;
+  margin: 2rem auto 0;
+  text-align: center;
+}
+
+.wk-wechat img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid rgb(var(--color-neutral-200));
+  border-radius: 0.9rem;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.1);
+}
+
+html.dark .wk-wechat img {
+  border-color: rgb(var(--color-neutral-700));
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.wk-wechat figcaption {
+  margin-top: 0.65rem;
+  color: rgb(var(--color-neutral-500));
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Social icons in the site footer. */
+.wk-footer-social > div {
+  justify-content: center;
+}
+
+.wk-footer-social .icon svg {
+  height: 1.3em;
+  width: 1.3em;
+}
+
 /* Let the illustration on the right of the Blowfish landing hero show
    through without making the centered headline hard to read. */
 #landing-hero-background > div.absolute.inset-0 {
