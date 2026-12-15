@@ -52,9 +52,9 @@ translationKey: "about"
 ## 关注我
 
 - [GitHub](https://github.com/scholarwukong)
-- [B站](https://space.bilibili.com/524500360)
-- [知乎](https://www.zhihu.com/people/85-45-51-34-2)
-- [小红书](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
+- [B站：ScholarWuKong](https://space.bilibili.com/524500360)
+- [知乎：墨路](https://www.zhihu.com/people/85-45-51-34-2)
+- [小红书：3550417596](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
 
 <a id="wechat"></a>
 

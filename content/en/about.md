@@ -52,9 +52,9 @@ My course materials and study notes are open-sourced in [ScholarWuKong-In-UESTC]
 ## Follow
 
 - [GitHub](https://github.com/scholarwukong)
-- [Bilibili](https://space.bilibili.com/524500360)
-- [Zhihu](https://www.zhihu.com/people/85-45-51-34-2)
-- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
+- [Bilibili: ScholarWuKong](https://space.bilibili.com/524500360)
+- [Zhihu: 墨路](https://www.zhihu.com/people/85-45-51-34-2)
+- [Xiaohongshu: 3550417596](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
 
 <a id="wechat"></a>
 
