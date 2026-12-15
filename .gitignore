@@ -4,6 +4,9 @@ resources/
 .hugo_build.lock
 .hugo-cache/
 
+# Local tooling (Hugo binary)
+.tools/
+
 # OS / editor
 .DS_Store
 Thumbs.db

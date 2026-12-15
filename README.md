@@ -7,11 +7,12 @@
 - 主题：Blowfish v3（个人资料首页、卡片文章列表、默认深色、支持浅色切换）
 - 功能：中英双语、站内搜索、标签/分类、RSS、阅读进度等
 - 仓库：<https://github.com/ScholarWuKong/ScholarWuKong.github.io>
+- 本地项目位置：`D:\ScholarWuKong\scholarwukong.com`
 
 ## 目录结构
 
 ```
-scholarwukong/
+scholarwukong.com/
 ├─ config/_default/
 │  ├─ hugo.toml              # 站点基础配置（baseURL、多语言、输出）
 │  ├─ params.toml            # 主题外观、首页布局、搜索等
@@ -44,12 +45,12 @@ scholarwukong/
 双击项目里的 `preview.cmd`，或在本目录运行：
 
 ```
-D:\DeepSeek\.tools\hugo\hugo.exe server --source D:\DeepSeek\scholarwukong --bind 127.0.0.1 --port 1313 --cacheDir D:\DeepSeek\scholarwukong\.hugo-cache
+D:\ScholarWuKong\scholarwukong.com\.tools\hugo\hugo.exe server --source D:\ScholarWuKong\scholarwukong.com --bind 127.0.0.1 --port 1313 --cacheDir D:\ScholarWuKong\scholarwukong.com\.hugo-cache
 ```
 
 然后打开 <http://localhost:1313/>。
 
-> 本机 Hugo 放在 `D:\DeepSeek\.tools\hugo\hugo.exe`，没有写进系统 PATH；换电脑时需要安装 Hugo Extended（建议 0.172.x）。
+> 本机 Hugo 放在项目内的 `.tools\hugo\hugo.exe`（已被 `.gitignore` 忽略），没有写进系统 PATH；换电脑时需要安装 Hugo Extended（建议 0.172.x）。
 
 ## 写新文章
 
@@ -97,7 +98,7 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 本地改完后：
 
 ```bash
-cd D:\DeepSeek\scholarwukong
+cd D:\ScholarWuKong\scholarwukong.com
 git add .
 git commit -m "new post"
 git push
