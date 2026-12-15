@@ -98,7 +98,7 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 - 首页布局：`[homepage] layout` 当前为 Blowfish 自带的 `landing`；首页主图通过 `content/*/_index.md` 的 `heroImage` 指定，也可切到 `profile`、`hero`、`card`、`background`。
 - 首页文案：`content/en/_index.md` 和 `content/zh/_index.md` 里的 `title`、`heroCaption`、`heroLead`、`heroButtons`。
 - 作者名、一句话简介、社交链接：`config/_default/languages.en.toml` 和 `languages.zh.toml` 里的 `[params.author]`。
-- 当前社交链接包含 GitHub、B站、知乎、小红书和微信公众号；平台图标在 `assets/icons/`。页脚图标由 `layouts/partials/extend-footer.html` 渲染。公众号二维码在 `static/images/wechat/wechat-qr.jpg`，显示在两个 About 页的“关注我 / Follow”区域，锚点为 `#wechat`。抖音的公开主页链接补齐后可继续加入。
+- 当前社交链接包含 GitHub、B站、知乎、小红书、抖音和微信公众号；平台图标在 `assets/icons/`。页脚图标由 `layouts/partials/extend-footer.html` 渲染。公众号二维码在 `static/images/wechat/wechat-qr.jpg`，显示在两个 About 页的“关注我 / Follow”区域，锚点为 `#wechat`。
 - 首页正文：`content/en/_index.md` 和 `content/zh/_index.md`。
 
 ## 学习资料仓库

@@ -22,5 +22,6 @@ contentDir = "content/zh"
       { bilibili = "https://space.bilibili.com/524500360" },
       { zhihu = "https://www.zhihu.com/people/85-45-51-34-2" },
       { xiaohongshu = "https://www.xiaohongshu.com/user/profile/64efda670000000004025b62" },
+      { douyin = "https://www.douyin.com/user/MS4wLjABAAAAf-erIhsP-9MNif3yNmM1fCFCBG47JcmRfxH0m2cuS9srA1gbPYuYzQzfLgHvZDuM" },
       { wechat = "/zh/about/#wechat" },
     ]

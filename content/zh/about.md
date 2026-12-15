@@ -55,6 +55,7 @@ translationKey: "about"
 - [B站：ScholarWuKong](https://space.bilibili.com/524500360)
 - [知乎：墨路](https://www.zhihu.com/people/85-45-51-34-2)
 - [小红书：3550417596](https://www.xiaohongshu.com/user/profile/64efda670000000004025b62)
+- [抖音：五色云间鹊（46317186210）](https://www.douyin.com/user/MS4wLjABAAAAf-erIhsP-9MNif3yNmM1fCFCBG47JcmRfxH0m2cuS9srA1gbPYuYzQzfLgHvZDuM)
 
 <a id="wechat"></a>
 
