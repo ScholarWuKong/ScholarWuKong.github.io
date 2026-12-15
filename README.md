@@ -32,7 +32,8 @@ scholarwukong.com/
 │     ├─ posts/              # 中文文章
 │     └─ about.md
 ├─ assets/img/
-│  └─ avatar.png             # 头像（AI 生成的齐天大圣艺术图）
+│  ├─ avatar.png             # 头像（AI 生成的齐天大圣艺术图）
+│  └─ jingu.svg              # 顶部金箍图标（矢量）
 ├─ assets/images/v3/         # landing 背景、hero 图与 Wukong 主题图
 ├─ themes/blowfish/          # 主题（随项目保存，MIT 协议）
 ├─ i18n/zh.yaml              # 中文界面翻译
@@ -88,6 +89,8 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 ## 修改外观与首页
 
 - 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（当前 `burufugu`，可选 `ocean`、`blowfish`、`autumn`、`neon` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
+- 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `Wukong`、中文 `悟空`）。
+- 顶部图标：`assets/img/jingu.svg`；favicon 与 `static/site.webmanifest` 使用同一套金箍图标。
 - 默认深/浅色：`defaultAppearance`。
 - 首页布局：`[homepage] layout`（当前 `landing`；也可用 `profile`、`hero`、`card`、`background`）。
 - 用户头像：`assets/img/avatar.png`。
@@ -129,5 +132,6 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 
 网站里的齐天大圣形象是 AI 生成的原创数字艺术图，不是影视剧、游戏原画或古版画：
 
+- 顶部金箍图标：站点自行绘制的 SVG，用于导航栏 Logo、favicon 和 PWA 图标。
 - 首页 hero 图、头像和 About 页插图：使用 Pollinations（Flux）生成的齐天大圣主题图，经过裁剪和背景合成。生成后已去掉服务水印，仅用于个人站点。
 - 若以后想换成具体的影视、游戏或画师作品，先确认图片授权，再替换 `assets/images/v3/wukong-hero.jpg`、`assets/img/avatar.png`、`static/images/wukong/wukong-art.jpg` 这三个文件。

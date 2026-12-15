@@ -5,7 +5,7 @@ colorScheme = "burufugu"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
-Logo = "img/avatar.png"
+Logo = "img/jingu.svg"
 
 enableSearch = true
 enableCodeCopy = true
