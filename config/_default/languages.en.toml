@@ -2,7 +2,7 @@ disabled = false
 locale = "en"
 label = "English"
 weight = 1
-title = "Wukong"
+title = "ScholarWuKong"
 contentDir = "content/en"
 
 [params]
@@ -10,7 +10,7 @@ contentDir = "content/en"
   isoCode = "en"
   rtl = false
   dateFormat = "2 January 2006"
-  description = "Personal website of Scholar Wukong — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
+  description = "Personal website of ScholarWuKong — a Software Engineering student at UESTC. Notes on code, computer systems, and learning, in English and Chinese."
 
   [params.author]
     name = "Scholar Wukong"

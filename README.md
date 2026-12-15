@@ -1,4 +1,4 @@
-# Scholar Wukong — 个人网站
+# ScholarWuKong — 个人网站
 
 一个基于 **Hugo + Blowfish** 的中英双语个人网站，已经部署在 GitHub Pages。
 
@@ -92,7 +92,7 @@ Blowfish 使用构建时生成的搜索索引，不需要数据库。点击右�
 ## 修改外观与首页
 
 - 主题颜色：`config/_default/params.toml` 里的 `colorScheme`（当前 `github`，可选 `ocean`、`blowfish`、`autumn`、`neon`、`terminal` 等，完整列表在 `themes/blowfish/assets/css/schemes/`）。
-- 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `Wukong`、中文 `悟空`）。
+- 站名：`config/_default/languages.en.toml` 与 `languages.zh.toml` 的 `title`（当前英文 `ScholarWuKong`、中文 `学者悟空`）。
 - 顶部图标：`assets/img/logo.png`；favicon 与 `static/site.webmanifest` 使用同一套黑白金箍图标。
 - 默认深/浅色：`defaultAppearance`。
 - 首页布局：`[homepage] layout` 当前为 Blowfish 自带的 `landing`；首页主图通过 `content/*/_index.md` 的 `heroImage` 指定，也可切到 `profile`、`hero`、`card`、`background`。
