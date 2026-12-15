@@ -13,8 +13,8 @@ enableStructuredBreadcrumbs = true
 
 mainSections = ["posts"]
 defaultFeaturedImage = "images/v3/tech-grid.svg"
-defaultBackgroundImage = "images/v3/site-background.svg"
-backgroundCanvas = false
+defaultBackgroundImage = "images/wukong/site-gallery-bg.jpg"
+backgroundCanvas = true
 hotlinkFeatureImage = false
 fingerprintAlgorithm = "sha512"
 

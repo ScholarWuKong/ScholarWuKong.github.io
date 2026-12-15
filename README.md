@@ -33,7 +33,8 @@ scholarwukong.com/
 │     └─ about.md
 ├─ assets/img/
 │  └─ logo.svg               # 金箍图标（导航栏、favicon）
-├─ assets/images/v3/         # 站点背景与默认文章卡片图
+├─ assets/images/v3/         # 默认文章卡片图等
+├─ assets/images/wukong/     # 首页主图与全站背景图
 ├─ assets/css/custom.css     # About 页图集样式
 ├─ layouts/partials/extend-head.html  # 生产环境注册 Service Worker
 ├─ layouts/partials/favicons.html     # 带版本参数的图标声明
@@ -136,6 +137,6 @@ GitHub Actions 会自动构建并部署，约 1 分钟后线上更新。如果 p
 - About 页图集：`static/images/wukong/ink.jpg`、`pavilion.jpg`、`cave.jpg`、`portrait.jpg`、`wu-poster.jpg`，同样由站长提供；其中 `portrait.jpg` 带有 **BY ANDY** 署名，`wu-poster.jpg` 带有 **WU Creative Painting Studio** 署名。
 - 站点图标：`assets/img/logo.svg`，站点自绘的金箍图标（金色圆环加两枚卷曲），用于导航栏 Logo、favicon 和 PWA 图标。
 - 默认文章卡片图：`assets/images/v3/tech-grid.svg`，站点自绘的代码/网格风格 SVG。
-- 站点背景：`assets/images/v3/site-background.svg`，来自 Blowfish 官方示例；当前首页已关闭背景动画。
+- 全站背景：`assets/images/wukong/site-gallery-bg.jpg`，由站长提供的五张插画拼合并轻微模糊，通过 Blowfish 的 `backgroundCanvas` 显示在页面背景。
 - 首页主图由 `content/*/_index.md` 的 `heroImage` 指定，图集在 `content/*/about.md` 中维护。
 - 站内加入了 `static/sw.js`（通过 `layouts/partials/extend-head.html` 在生产环境注册），页面导航会优先走网络，避免浏览器一直显示旧版本；主题 CSS/JS 本身带指纹。GitHub Pages 的 CDN 仍可能在部署后短暂缓存旧页面，第一次可用强制刷新。
